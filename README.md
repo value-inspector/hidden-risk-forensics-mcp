@@ -1,6 +1,5 @@
 [![Listed on Glama MCP](https://img.shields.io/badge/Glama_MCP-Grade_A-brightgreen)](https://glama.ai/mcp/connectors/dev.workers.armandoexcels.hidden-risk-forensics/hidden-risk-forensics)
 [![x402 Protocol](https://img.shields.io/badge/x402_v2-USDC_on_Base-blue)](https://hidden-risk-forensics.armandoexcels.workers.dev/)
-[![verified owner on brick.blue](https://brick.blue/api/v1/agents/4ce05b412d744d16/badge.svg)](https://brick.blue/agent/4ce05b412d744d16?ref=badge)
 
 Hidden Risk Forensics
 
