@@ -2,11 +2,12 @@
   "$schema": "https://modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.value-inspector/hidden-risk-forensics-mcp",
   "title": "Hidden Risk Forensics",
-  "description": "Human-audited forensic accounting & financial intelligence for emerging markets & global equities (x402 on Base).",
+  "description": "Human-audited forensic accounting & financial intelligence for AI agents (x402 on Base).",
+
   "websiteUrl": "https://github.com/value-inspector/hidden-risk-forensics-mcp",
   "icons": [
     {
-      "src": "https://githubusercontent.com",
+      "src": "https://avatars.githubusercontent.com/u/366780280?v=4",
       "mimeType": "image/png",
       "sizes": ["256x256"]
     }
