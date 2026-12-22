@@ -1,11 +1,11 @@
 {
   "$schema": "https://modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.CFAdeepvalueseeker/hidden-risk-forensics-mcp",
+  "name": "io.github.value-inspector/hidden-risk-forensics-mcp",
   "description": "Human-audited forensic accounting & financial intelligence for emerging markets (x402 on Base)."
 ,
   "version": "2.0.0",
   "repository": {
-    "url": "https://github.com/CFAdeepvalueseeker/hidden-risk-forensics-mcp",
+    "url": "https://github.com/value-inspector/hidden-risk-forensics-mcp",
     "source": "github"
   },
   "remotes": [
