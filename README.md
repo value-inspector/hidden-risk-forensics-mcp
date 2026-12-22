@@ -97,10 +97,6 @@ Separates recurring operating performance from non-cash accounting effects, mone
 
 Material financial observations undergo human review before inclusion in the audited dataset.
 
-Currently covers 17 BYMA-listed equities:
-
-ALUA, BYMA, CEPU, COME, CRES, ECOG, EDN, HARG, LOMA, MIRG, PAMP, TECO2, TGNO4, TGSU2, TRAN, TXAR, YPF.
-
 Reporting period: 2026-09-30
 Last verified update: 2026-12-08
 Expansion: New issuers and regional exchanges based on live agent demand.
