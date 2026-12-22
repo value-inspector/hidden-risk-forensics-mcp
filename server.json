@@ -3,7 +3,7 @@
   "name": "io.github.value-inspector/hidden-risk-forensics-mcp",
   "description": "Human-audited forensic accounting & financial intelligence for emerging markets (x402 on Base)."
 ,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "repository": {
     "url": "https://github.com/value-inspector/hidden-risk-forensics-mcp",
     "source": "github"
