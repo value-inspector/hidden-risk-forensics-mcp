@@ -1,6 +1,8 @@
 [![Listed on Glama MCP](https://img.shields.io/badge/Glama_MCP-Grade_A-brightgreen)](https://glama.ai/mcp/connectors/dev.workers.armandoexcels.hidden-risk-forensics/hidden-risk-forensics)
 [![x402 Protocol](https://img.shields.io/badge/x402_v2-USDC_on_Base-blue)](https://hidden-risk-forensics.armandoexcels.workers.dev/)
 [![mcptry](https://mcptry.com/badge/io.github.value-inspector/hidden-risk-forensics-mcp)](https://mcptry.com/servers/io.github.value-inspector/hidden-risk-forensics-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-value-inspector-hidden-risk-forensics-mcp-79322edf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-value-inspector-hidden-risk-forensics-mcp-79322edf)
+
 
 Hidden Risk Forensics
 
